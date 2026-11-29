@@ -86,10 +86,39 @@
       </div>
     </article>
 
-    <article class="soon" id="next" aria-labelledby="next-title">
-      <p class="kind">Next</p>
-      <h2 id="next-title">Coming soon</h2>
-      <p>This space is kept for what I'm building now.</p>
+    <article class="now" id="exs">
+      <div class="now-text">
+        <p class="kind">Now · open source · November 2026</p>
+        <h2>exs</h2>
+        <p class="pitch">A build server for Expo and React Native apps. It builds each native binary once and hands it to every git worktree, AI agent and Mac that asks for the same one, so nobody waits for the same 14-minute build twice.</p>
+        <ul class="points">
+          <li>Builds keyed by the app's native fingerprint</li>
+          <li>Two requests for the same build share one build</li>
+          <li>No Pods or build folders left in each worktree</li>
+          <li>Works with Claude Code and Codex out of the box</li>
+        </ul>
+        <p class="stack">TypeScript · Node · Xcode · Gradle · MCP</p>
+        <p class="doors">
+          <a class="door" href="https://exs.salemkode.com/">See how it works</a>
+          <a class="door door--plain" href="https://github.com/salemkode/exs">Source</a>
+        </p>
+      </div>
+      <figure class="now-numbers">
+        <table>
+          <caption>An iOS build of a production Expo app</caption>
+          <thead>
+            <tr><th scope="col">When</th><th scope="col">Before</th><th scope="col">With exs</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Running it again</th><td>850 s</td><td>2 s</td></tr>
+            <tr><th scope="row">Another worktree</th><td>384–779 s</td><td>2 s</td></tr>
+            <tr><th scope="row">A JS-only edit</th><td>850 s</td><td>2.2 s</td></tr>
+            <tr><th scope="row">A native change</th><td>877 s</td><td>84–90 s</td></tr>
+            <tr><th scope="row">Disk per worktree</th><td>6.2 GB</td><td>0</td></tr>
+          </tbody>
+        </table>
+        <figcaption>A first build takes as long as before. exs saves the time by never doing it twice.</figcaption>
+      </figure>
     </article>
 
     <div class="sprint" id="sprint">
